@@ -1,0 +1,125 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 420px;
+    max-width: 90%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+h2, h3 {
+    color: #333;
+}
+
+input, select {
+    width: 90%;
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 14px;
+    margin: 8px 4px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.btns {
+    margin-top: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f1f1f1;
+    margin: 6px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.gets {
+    color: green;
+    font-weight: bold;
+}
+
+.owes {
+    color: red;
+    font-weight: bold;
+}
+
+.person-view-box {
+    background: #f8f9fa;
+    padding: 16px;
+    border-radius: 10px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.person-summary {
+    background: #eef6ff;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+
+.person-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.person-card {
+    background: white;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.person-card h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.person-card ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+.person-card li {
+    background: #f1f1f1;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.danger {
+    background: #dc3545;
+}
+
+.danger:hover {
+    background: #b02a37;
+}

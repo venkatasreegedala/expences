@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Splitter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>💸 Smart Expense Splitter</h2>
+
+        <label for="payer">Payer</label>
+        <input type="text" id="payer" placeholder="Enter payer name">
+
+        <label for="amount">Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <label for="count">Number of people excluding payer</label>
+        <input type="number" id="count" placeholder="Enter number">
+
+        <button onclick="generateInputs()">Enter Names</button>
+
+        <div id="names"></div>
+
+
+        <div class="btns">
+            <button onclick="calculateExpense()">Calculate</button>
+            <button onclick="rememberExpense()">Remember</button>
+            <button onclick="loadBalances()">Current</button>
+            <button class="danger" onclick="clearAll()">Clear All</button>
+        </div>
+
+        <h3>Result</h3>
+        <ul id="result"></ul>
+
+        <h3>Settle Up</h3>
+
+<div class="settle-box">
+    <label for="from">Who is paying?</label>
+    <select id="from" onchange="updateSettlePreview()"></select>
+
+    <label for="to">Who is receiving?</label>
+    <select id="to" onchange="updateSettlePreview()"></select>
+
+    <label for="settleAmount">Amount to settle</label>
+    <input type="number" id="settleAmount" placeholder="Enter amount" oninput="updateSettlePreview()">
+
+    <p id="settlePreview" class="preview-text">Select users and enter amount.</p>
+
+    <button onclick="settleExpense()">Settle</button>
+</div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
+<h3>View by Person</h3>
+
+<div class="person-view-box">
+    <label for="personSelect">Select person</label>
+    <select id="personSelect" onchange="loadPersonDetails()"></select>
+
+    <div id="personSummary" class="person-summary">
+        <p>Select a person to see details.</p>
+    </div>
+
+    <div class="person-columns">
+        <div class="person-card">
+            <h4>Should Receive From</h4>
+            <ul id="receiveList"></ul>
+        </div>
+
+        <div class="person-card">
+            <h4>Should Pay To</h4>
+            <ul id="payList"></ul>
+        </div>
+    </div>
+</div>
